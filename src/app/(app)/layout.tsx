@@ -43,6 +43,9 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
           <a href="https://hextara.com/" target="_blank" rel="noreferrer" className="block px-3 text-xs text-zinc-400 hover:text-zinc-600">
             Made by Hextara
           </a>
+          <a href="https://github.com/iemabdulrafay/mailroom-open" target="_blank" rel="noreferrer" className="block px-3 text-xs text-zinc-400 hover:text-zinc-600">
+            Source code (AGPL-3.0)
+          </a>
         </div>
       </aside>
       <div className="flex min-w-0 flex-1 flex-col">

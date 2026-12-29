@@ -322,7 +322,7 @@ export default async function SettingsPage({ searchParams }: { searchParams: Pro
         </Card>
 
         <Card title="About">
-          <p className="text-sm">This is Mailroom {APP_VERSION}. It is free software under the AGPL-3.0 licence.</p>
+          <p className="text-sm">This is Mailroom {APP_VERSION}. It is free software under the AGPL-3.0 licence. <a href="https://github.com/iemabdulrafay/mailroom-open" target="_blank" rel="noreferrer" className="font-semibold text-indigo-700 hover:underline">Get the source code</a>.</p>
         </Card>
 
         <div id="desktop" />
