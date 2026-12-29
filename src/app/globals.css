@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* Agent dashboard animations */
+@keyframes mr-flow { to { stroke-dashoffset: -34; } }
+@keyframes mr-spin { to { transform: rotate(360deg); } }
+@keyframes mr-pulse { 50% { opacity: 0.35; } }
+@keyframes mr-ring { 0% { opacity: 0.7; transform: scale(1); } 100% { opacity: 0; transform: scale(1.35); } }
+.mr-flow { animation: mr-flow 1.4s linear infinite; }
+.mr-spin-slow { animation: mr-spin 90s linear infinite; }
+.mr-spin-rev { animation: mr-spin 60s linear infinite reverse; }
+.mr-pulse { animation: mr-pulse 2.4s ease-in-out infinite; }
+.mr-ring { transform-box: fill-box; transform-origin: center; animation: mr-ring 2s ease-out infinite; }
+.mr-node { cursor: pointer; transition: opacity 0.2s; }
+.mr-node:hover { opacity: 0.85; }
+@media (prefers-reduced-motion: reduce) {
+  .mr-flow, .mr-spin-slow, .mr-spin-rev, .mr-pulse, .mr-ring { animation: none; }
+}

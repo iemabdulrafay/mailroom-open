@@ -1,0 +1,20 @@
+MAILROOM
+Copyright (c) 2026 Hextara
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License, version 3, as published by
+the Free Software Foundation.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR
+A PARTICULAR PURPOSE. See the GNU Affero General Public License for details:
+https://www.gnu.org/licenses/agpl-3.0.html
+
+YOUR RESPONSIBILITY FOR THE EMAILS YOU SEND
+You are responsible for every email sent with Mailroom. That includes having
+the right to email each contact, honouring every unsubscribe request, and
+including your real business name and postal address where the law requires
+it. Do not use Mailroom for spam, phishing or any unlawful purpose.
+
+Third-party software keeps its own licence; see THIRD-PARTY-NOTICES.txt in the
+installed program folder.

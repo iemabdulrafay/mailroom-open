@@ -1,0 +1,62 @@
+{
+  "name": "mailroom-open-desktop",
+  "productName": "Mailroom Open",
+  "version": "1.5.7",
+  "description": "Mailroom: email campaigns, outreach and AI on your own computer.",
+  "author": "Hextara",
+  "homepage": "https://hextara.com",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  },
+  "scripts": {
+    "start": "electron .",
+    "build:server": "node scripts/prepare-server.mjs",
+    "dist": "node scripts/prepare-server.mjs && electron-builder --win nsis --x64"
+  },
+  "build": {
+    "appId": "org.mailroom.open",
+    "productName": "Mailroom Open",
+    "copyright": "Copyright © 2026 Hextara",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "package.json",
+      "build/icon.png"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "executableName": "Mailroom Open"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Mailroom Open",
+      "uninstallDisplayName": "Mailroom Open",
+      "license": "LICENSE.txt",
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "Mailroom-Open-Setup-${version}.exe",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico"
+    },
+    "afterPack": "scripts/after-pack.js"
+  }
+}

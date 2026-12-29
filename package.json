@@ -1,0 +1,38 @@
+{
+  "name": "mailroom",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "dev": "next dev -p 3160",
+    "build": "next build",
+    "start": "next start -p 3160",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "dev:smtp": "node scripts/dev-smtp.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "imapflow": "^2.12.2",
+    "lucide-react": "^1.87.0",
+    "mailparser": "^3.15.2",
+    "next": "16.5.0",
+    "nodemailer": "^10.6.3",
+    "openai": "^7.69.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^24.19.4",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "smtp-server": "^3.21.9",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
