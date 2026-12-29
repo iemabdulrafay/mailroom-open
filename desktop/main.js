@@ -131,7 +131,7 @@ async function startServer(cfg) {
       app.quit();
     }
   });
-  await waitForServer(port, 60_000);
+  await waitForServer(port, 180_000); // a first start on a slow PC can take well over a minute
   log("server ready");
 }
 
